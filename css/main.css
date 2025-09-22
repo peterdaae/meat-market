@@ -1,0 +1,139 @@
+@import "./streng-reset.css";
+@import "./normalize.css";
+
+/*SHARED ELEMENTS BOTH PAGES*/
+body{
+    margin:0;
+}
+
+#navbar__title{
+    margin: 0;
+}
+
+.product--add{
+  cursor: pointer;
+  text-align: center;
+  color: white;
+  background: #008060;
+  border-radius: 4px;
+  font-weight: 500;
+  font-size: 14px;        
+}
+
+#price{
+  font-weight: bold;
+}
+
+nav {
+    background-color: red;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    text-align: center;
+}
+
+.fa-egg {
+    padding: 10%;
+    height: 30px;
+}
+
+.navbar__container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 11%;
+    height: 100%;
+}
+
+.navbar__link--container{
+    padding:10px;
+    display: flex;
+    gap: 1rem;
+}
+
+a {
+     text-decoration: none;
+     color:white;
+     text-align: center;
+}
+
+/*PAGE 1 ELEMENTS*/
+.products-grid{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-gap: 1rem;
+}
+
+.table{
+  width: 100%;
+  border: 2px solid black;
+  text-align: center;
+}
+
+.table th, .table td {
+ border: 2px solid black;
+ width:25%;
+}
+
+.responsive-image{
+    width: 100%;
+    object-fit: cover;
+}
+
+.responsiveTableImage{
+  width: 20%;
+}
+
+
+/*PAGE 2 ELEMENTS*/
+h3{
+  text-align: center;
+  padding:5px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+
+/*SHARED MEDIA QUERIES BOTH PAGES*/
+/*Phone*/
+.col-12{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        grid-column: auto / span 12;
+}
+
+/*Tablet*/
+@media screen and (min-width: 768px) {
+  .col-6 {
+        grid-column: auto / span 6;
+  }
+}
+
+/*Desktop*/
+@media screen and (min-width: 1200px) {
+  .col-3 {
+    grid-column: auto / span 3;
+    
+  }
+}
+
+
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
